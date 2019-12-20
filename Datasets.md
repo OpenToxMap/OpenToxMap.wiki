@@ -1,2 +1,24 @@
-This page will be used to track the data-sets used in the original site and replacements. 
+This page will be used to track the data-sets used in the original site and replacements.
 
+The following list of data is from the last [Internet Archive](https://web.archive.org/web/20191214030326/https://toxmap.nlm.nih.gov/toxmap/faq/2009/08/what-data-sources-does-toxmap-use.html) capture of the TOXMAP application before it being decommissioned on December 14th, 2019.  
+
+* **Toxic Release Inventory (TRI)** - TOXMAP uses the TRI data from the 2016 National Analysis dataset
+
+* **EPA's CERCLIS** - Information about Superfund sites, such as the current status of cleanup efforts, cleanup milestones reached, and amounts of liquid and solid media treated at sites on the National Priorities List (NPL) or under consideration for the NPL.
+* **US Census** - TOXMAP Census data from 2000 and 2010 which includes selected details about county-level demographics (age, male/female ratio, population and race/ethnicity). The Native Lands layer is also comprised of data from the US Census.
+* **National Cancer Institute SEER** - NCI's cancer and disease mortality data.
+
+* **EPA's Air Markets Program Data (AMPD)** - A publicly-available data system from the EPA Clean Air Markets program. TOXMAP displays all facilities in all programs covered in the AMPD in 2017 whose primary or secondary fuel type is coal-related (e.g., Coal, Coal Refuse, and Petroleum Coke).
+
+* **Energy Information Administration (EIA)** - Coal plants in TOXMAP link to their associated record in the EIA Electricity Data Browser.
+
+* **EPA's Facility Registry System (FRS)** - TOXMAP plots the location of TRI facilities using addresses and coordinates from the EPA's Facility Registry System (FRS). The FRS is a centrally managed database that identifies facilities, sites or places subject to environmental regulations or of environmental interest.
+
+* **Hazardous Substances Databank (HSDB)** - A comprehensive toxicological information on more than 4,700 chemicals. Data in HSDB are peer-reviewed, and are derived and referenced from a core set of books, government documents, technical reports and selected primary journal literature. For more information, see the HSDB Fact Sheet.
+
+* **The Bureau of Economic Analysis (BEA)** - Part of the US Department of Commerce, publishes the per capita personal income data used by TOXMAP.
+
+* **National Atlas of the United States of America (USGS)** - (now part of The National Map) for 1990 county-level demographics (age, male/female ratio, population and race/ethnicity) and can be found in its original form on the US Census Bureau's website.
+* **Environment and Climate Change Canada** - published data from the NPRI, Canada's legislated, publicly accessible inventory of pollutant releases (to air, water and land), disposals and transfers for recycling.
+
+* **Nuclear Regulatory Commission** - commercial nuclear power plant data found in TOXMAP.
