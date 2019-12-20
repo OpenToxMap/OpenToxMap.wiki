@@ -1,5 +1,22 @@
 This page will be used to track the data-sets used in the original site and replacements.
 
+# Data Sources
+
+| Dataset        |  Update Frequency | GeoJSON | WMS | Esri REST | JSON | CSV | SHP |
+| ------------- | ------------- | ----- | ----- | ------ |----- | ------ | ------ |
+| Toxic Release Inventory (TRI) | | | | | | | |
+| Superfund Sites | | | | | | | |
+| US Census Data | | | | | | | |
+| National Cancer Institute SEER | | | | | | | |
+| EPA's Air Markets Program Data | | | | | | | |
+| Energy Information Administration (EIA) - Coal Plants | | | | | | | |
+| EPA's Facility Registry System (FRS) | | | | | | | |
+| Hazardous Substances Databank (HSDB) | | | | | | | |
+| The Bureau of Economic Analysis (BEA) | | | | | | | |
+| National Atlas of the United States of America (USGS) | | | | | | | |
+| Environment and Climate Change Canada | | | | | | | |
+| Nuclear Regulatory Commission | | | | | | | |
+
 # Data Descriptions from Original Site
 
 The following list of data is from the last [Internet Archive](https://web.archive.org/web/20191214030326/https://toxmap.nlm.nih.gov/toxmap/faq/2009/08/what-data-sources-does-toxmap-use.html) capture of the TOXMAP application before it being decommissioned on December 14th, 2019.  
@@ -27,20 +44,3 @@ The following list of data is from the last [Internet Archive](https://web.archi
 * **Environment and Climate Change Canada** - published data from the NPRI, Canada's legislated, publicly accessible inventory of pollutant releases (to air, water and land), disposals and transfers for recycling.
 
 * **Nuclear Regulatory Commission** - commercial nuclear power plant data found in TOXMAP.
-
-# Data Sources
-
-| Dataset        |  Update Frequency | GeoJSON | WMS | Esri REST | JSON | CSV | SHP |
-| ------------- | ------------- | ----- | ----- | ------ |----- | ------ | ------ |
-| Toxic Release Inventory (TRI) | | | | | | | |
-| Superfund Sites | | | | | | | |
-| US Census Data | | | | | | | |
-| National Cancer Institute SEER | | | | | | | |
-| EPA's Air Markets Program Data | | | | | | | |
-| Energy Information Administration (EIA) - Coal Plants | | | | | | | |
-| EPA's Facility Registry System (FRS) | | | | | | | |
-| Hazardous Substances Databank (HSDB) | | | | | | | |
-| The Bureau of Economic Analysis (BEA) | | | | | | | |
-| National Atlas of the United States of America (USGS) | | | | | | | |
-| Environment and Climate Change Canada | | | | | | | |
-| Nuclear Regulatory Commission | | | | | | | |
