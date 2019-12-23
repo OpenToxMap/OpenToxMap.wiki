@@ -3,8 +3,8 @@ This page will be used to track the data-sets used in the original site and repl
 # Data Sources
 
 | Dataset        |  Update Frequency | GeoJSON | WMS | Esri REST | JSON | CSV | SHP |
-| ------------- | ------------- | ----- | ----- | ------ |----- | ------ | ------ |
-| Toxic Release Inventory (TRI) | | | | | | | |
+| -------------- | ----------------- | :-----: | :--: | :------: |----- | ------ | ------ |
+| Toxic Release Inventory (TRI) | | [Y](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson) | [Y](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS) | [Y](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer/23/query?outFields=*&where=1%3D1) | | [Y](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.csv?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D) | [Y](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.zip?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D) |
 | Superfund Sites | | | | | | | |
 | US Census Data | | | | | | | |
 | National Cancer Institute SEER | | | | | | | |
