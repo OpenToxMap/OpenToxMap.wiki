@@ -5,7 +5,7 @@ This page will be used to track the data-sets used in the original site and repl
 | Dataset        |  Update Frequency | GeoJSON | WMS | Esri REST | JSON | CSV | SHP |
 | -------------- | :---------------: | :-----: | :--: | :------: |:---: | :---: | :----: |
 | [Toxic Release Inventory (TRI)](https://edg.epa.gov/metadata/catalog/search/resource/details.page?uuid=%7BFA9226D4-30CB-4DC5-AEA9-FCB2A03CA7C5%7D) | Monthly | [Y](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson) | [Y](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS) | [Y](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer/23/query?outFields=*&where=1%3D1) | | [Y](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.csv?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D) | [Y](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.zip?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D) |
-| Superfund Sites | | | | | | | |
+| Superfund Sites | | | |[Y](https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/Superfund_National_Priorities_List_(NPL)_Sites_with_Status_Information/FeatureServer/0) | | | |
 | US Census Data | | | | | | | |
 | National Cancer Institute SEER | | | | | | | |
 | EPA's Air Markets Program Data | | | | | | | |
