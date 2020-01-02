@@ -10,6 +10,7 @@ The following list of data is from the last [Internet Archive](https://web.archi
 TOXMAP uses the TRI data from the 2016 National Analysis dataset
 **Update Frequency:** Monthly
 **Available as:**
+| | |
 | ----- | ----- |
 | [GeoJSON](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson) | [JSON]() |
 | [WMS](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS) | [CSV]() |
