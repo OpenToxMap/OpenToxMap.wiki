@@ -6,7 +6,9 @@ This page will be used to track the data-sets used in the original site and repl
 
 The following list of data is from the last [Internet Archive](https://web.archive.org/web/20191214030326/https://toxmap.nlm.nih.gov/toxmap/faq/2009/08/what-data-sources-does-toxmap-use.html) capture of the TOXMAP application before it being decommissioned on December 14th, 2019.  
 
-* ## Toxic Release Inventory (TRI) - TOXMAP uses the TRI data from the 2016 National Analysis dataset
+* ## Toxic Release Inventory (TRI)
+
+TOXMAP uses the TRI data from the 2016 National Analysis dataset
 
 **Available as:**
 - [GeoJSON](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson)
