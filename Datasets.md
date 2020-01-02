@@ -10,15 +10,10 @@ The following list of data is from the last [Internet Archive](https://web.archi
 TOXMAP uses the TRI data from the 2016 National Analysis dataset
 **Update Frequency:** Monthly
 **Available as:**
-|
-- [GeoJSON](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson)
-- [WMS](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS)
-- [Esri REST](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/)
-|
-- [JSON]()
-- [CSV]()
-- [SHP]()
-|
+
+| [GeoJSON](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson) | [JSON]() |
+| [WMS](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS) | [CSV]() |
+| [Esri REST](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/) | [SHP]() |
 
 ##EPA's CERCLIS
 Information about Superfund sites, such as the current status of cleanup efforts, cleanup milestones reached, and amounts of liquid and solid media treated at sites on the National Priorities List (NPL) or under consideration for the NPL.
