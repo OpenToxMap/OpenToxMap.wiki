@@ -15,9 +15,9 @@ TOXMAP uses the TRI data from the 2016 National Analysis dataset
 - [GeoJSON](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson)
 - [WMS](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS)
 - [Esri REST](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/)
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- JSON
+- CSV
+- SHP
 
 ## EPA's CERCLIS
 Information about Superfund sites, such as the current status of cleanup efforts, cleanup milestones reached, and amounts of liquid and solid media treated at sites on the National Priorities List (NPL) or under consideration for the NPL.
@@ -25,12 +25,12 @@ Information about Superfund sites, such as the current status of cleanup efforts
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## US Census
 TOXMAP Census data from 2000 and 2010 which includes selected details about county-level demographics (age, male/female ratio, population and race/ethnicity). The Native Lands layer is also comprised of data from the US Census.
@@ -38,12 +38,12 @@ TOXMAP Census data from 2000 and 2010 which includes selected details about coun
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## National Cancer Institute SEER
 NCI's cancer and disease mortality data.
@@ -51,12 +51,12 @@ NCI's cancer and disease mortality data.
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## EPA's Air Markets Program Data (AMPD)
 
@@ -65,12 +65,12 @@ A publicly-available data system from the EPA Clean Air Markets program. TOXMAP 
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## Energy Information Administration (EIA)
 Coal plants in TOXMAP link to their associated record in the EIA Electricity Data Browser.
@@ -78,12 +78,12 @@ Coal plants in TOXMAP link to their associated record in the EIA Electricity Dat
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## EPA's Facility Registry System (FRS)
 TOXMAP plots the location of TRI facilities using addresses and coordinates from the EPA's Facility Registry System (FRS). The FRS is a centrally managed database that identifies facilities, sites or places subject to environmental regulations or of environmental interest.
@@ -91,12 +91,12 @@ TOXMAP plots the location of TRI facilities using addresses and coordinates from
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## Hazardous Substances Databank (HSDB)
 A comprehensive toxicological information on more than 4,700 chemicals. Data in HSDB are peer-reviewed, and are derived and referenced from a core set of books, government documents, technical reports and selected primary journal literature. For more information, see the HSDB Fact Sheet.
@@ -104,12 +104,12 @@ A comprehensive toxicological information on more than 4,700 chemicals. Data in 
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## The Bureau of Economic Analysis (BEA)
 Part of the US Department of Commerce, publishes the per capita personal income data used by TOXMAP.
@@ -117,12 +117,12 @@ Part of the US Department of Commerce, publishes the per capita personal income 
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## National Atlas of the United States of America (USGS)
 Now part of The National Map for 1990 county-level demographics (age, male/female ratio, population and race/ethnicity) and can be found in its original form on the US Census Bureau's website.
@@ -130,12 +130,12 @@ Now part of The National Map for 1990 county-level demographics (age, male/femal
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## Environment and Climate Change Canada
 Published data from the NPRI, Canada's legislated, publicly accessible inventory of pollutant releases (to air, water and land), disposals and transfers for recycling.
@@ -143,12 +143,12 @@ Published data from the NPRI, Canada's legislated, publicly accessible inventory
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
 
 ## Nuclear Regulatory Commission
 Commercial nuclear power plant data found in TOXMAP.
@@ -156,9 +156,9 @@ Commercial nuclear power plant data found in TOXMAP.
 **Update Frequency:** Unknown
 
 **Available as:**
-- [GeoJSON]()
-- [WMS]()
-- [Esri REST]()
-- [JSON]()
-- [CSV]()
-- [SHP]()
+- GeoJSON
+- WMS
+- Esri REST
+- JSON
+- CSV
+- SHP
