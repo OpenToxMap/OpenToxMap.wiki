@@ -19,7 +19,7 @@ TOXMAP uses the TRI data from the 2016 National Analysis dataset
 - [CSV]()
 - [SHP]()
 
-##EPA's CERCLIS
+## EPA's CERCLIS
 Information about Superfund sites, such as the current status of cleanup efforts, cleanup milestones reached, and amounts of liquid and solid media treated at sites on the National Priorities List (NPL) or under consideration for the NPL.
 
 **Update Frequency:** Unknown
@@ -32,7 +32,7 @@ Information about Superfund sites, such as the current status of cleanup efforts
 - [CSV]()
 - [SHP]()
 
-##US Census
+## US Census
 TOXMAP Census data from 2000 and 2010 which includes selected details about county-level demographics (age, male/female ratio, population and race/ethnicity). The Native Lands layer is also comprised of data from the US Census.
 
 **Update Frequency:** Unknown
@@ -45,7 +45,7 @@ TOXMAP Census data from 2000 and 2010 which includes selected details about coun
 - [CSV]()
 - [SHP]()
 
-##National Cancer Institute SEER
+## National Cancer Institute SEER
 NCI's cancer and disease mortality data.
 
 **Update Frequency:** Unknown
@@ -58,7 +58,7 @@ NCI's cancer and disease mortality data.
 - [CSV]()
 - [SHP]()
 
-##EPA's Air Markets Program Data (AMPD)
+## EPA's Air Markets Program Data (AMPD)
 
 A publicly-available data system from the EPA Clean Air Markets program. TOXMAP displays all facilities in all programs covered in the AMPD in 2017 whose primary or secondary fuel type is coal-related (e.g., Coal, Coal Refuse, and Petroleum Coke).
 
@@ -72,7 +72,7 @@ A publicly-available data system from the EPA Clean Air Markets program. TOXMAP 
 - [CSV]()
 - [SHP]()
 
-##Energy Information Administration (EIA)
+## Energy Information Administration (EIA)
 Coal plants in TOXMAP link to their associated record in the EIA Electricity Data Browser.
 
 **Update Frequency:** Unknown
@@ -85,7 +85,7 @@ Coal plants in TOXMAP link to their associated record in the EIA Electricity Dat
 - [CSV]()
 - [SHP]()
 
-##EPA's Facility Registry System (FRS)
+## EPA's Facility Registry System (FRS)
 TOXMAP plots the location of TRI facilities using addresses and coordinates from the EPA's Facility Registry System (FRS). The FRS is a centrally managed database that identifies facilities, sites or places subject to environmental regulations or of environmental interest.
 
 **Update Frequency:** Unknown
@@ -98,7 +98,7 @@ TOXMAP plots the location of TRI facilities using addresses and coordinates from
 - [CSV]()
 - [SHP]()
 
-##Hazardous Substances Databank (HSDB)
+## Hazardous Substances Databank (HSDB)
 A comprehensive toxicological information on more than 4,700 chemicals. Data in HSDB are peer-reviewed, and are derived and referenced from a core set of books, government documents, technical reports and selected primary journal literature. For more information, see the HSDB Fact Sheet.
 
 **Update Frequency:** Unknown
@@ -111,7 +111,7 @@ A comprehensive toxicological information on more than 4,700 chemicals. Data in 
 - [CSV]()
 - [SHP]()
 
-##The Bureau of Economic Analysis (BEA)
+## The Bureau of Economic Analysis (BEA)
 Part of the US Department of Commerce, publishes the per capita personal income data used by TOXMAP.
 
 **Update Frequency:** Unknown
@@ -124,7 +124,7 @@ Part of the US Department of Commerce, publishes the per capita personal income 
 - [CSV]()
 - [SHP]()
 
-##National Atlas of the United States of America (USGS)
+## National Atlas of the United States of America (USGS)
 Now part of The National Map for 1990 county-level demographics (age, male/female ratio, population and race/ethnicity) and can be found in its original form on the US Census Bureau's website.
 
 **Update Frequency:** Unknown
@@ -137,7 +137,7 @@ Now part of The National Map for 1990 county-level demographics (age, male/femal
 - [CSV]()
 - [SHP]()
 
-##Environment and Climate Change Canada
+## Environment and Climate Change Canada
 Published data from the NPRI, Canada's legislated, publicly accessible inventory of pollutant releases (to air, water and land), disposals and transfers for recycling.
 
 **Update Frequency:** Unknown
@@ -150,7 +150,7 @@ Published data from the NPRI, Canada's legislated, publicly accessible inventory
 - [CSV]()
 - [SHP]()
 
-##Nuclear Regulatory Commission
+## Nuclear Regulatory Commission
 Commercial nuclear power plant data found in TOXMAP.
 
 **Update Frequency:** Unknown
