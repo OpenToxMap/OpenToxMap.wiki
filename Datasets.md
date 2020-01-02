@@ -21,8 +21,10 @@ TOXMAP uses the TRI data from the 2016 National Analysis dataset
 - [CSV](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.csv?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D)
 - [SHP](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.zip?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D)
 
-## EPA's CERCLIS
+## EPA's CERCLIS & FRS
 Information about Superfund sites, such as the current status of cleanup efforts, cleanup milestones reached, and amounts of liquid and solid media treated at sites on the National Priorities List (NPL) or under consideration for the NPL.
+
+TOXMAP plots the location of TRI facilities using addresses and coordinates from the EPA's Facility Registry System (FRS). The FRS is a centrally managed database that identifies facilities, sites or places subject to environmental regulations or of environmental interest.
 
 **[Metadata](https://www.arcgis.com/home/item.html?id=e2442b425b114b7588bdb27ba128af95)**
 
@@ -42,23 +44,20 @@ TOXMAP Census data from 2000 and 2010 which includes selected details about coun
 NCI's cancer and disease mortality data.
 
 ## EPA's Air Markets Program Data (AMPD)
-
 A publicly-available data system from the EPA Clean Air Markets program. TOXMAP displays all facilities in all programs covered in the AMPD in 2017 whose primary or secondary fuel type is coal-related (e.g., Coal, Coal Refuse, and Petroleum Coke).
 
 **[Potential Source Website for Spatial](https://ampd.epa.gov/ampd/)**
-
-**[Electricity Data Browser](https://www.eia.gov/electricity/data/browser/#/plant/3845)**
 
 ## Energy Information Administration (EIA)
 Coal plants in TOXMAP link to their associated record in the EIA Electricity Data Browser.
 
 **[Potential Source Website](https://www.eia.gov/state/maps.php)**
-
-## EPA's Facility Registry System (FRS)
-TOXMAP plots the location of TRI facilities using addresses and coordinates from the EPA's Facility Registry System (FRS). The FRS is a centrally managed database that identifies facilities, sites or places subject to environmental regulations or of environmental interest.
+**[Electricity Data Browser](https://www.eia.gov/electricity/data/browser/#/plant/3845)**
 
 ## Hazardous Substances Databank (HSDB)
 A comprehensive toxicological information on more than 4,700 chemicals. Data in HSDB are peer-reviewed, and are derived and referenced from a core set of books, government documents, technical reports and selected primary journal literature. For more information, see the HSDB Fact Sheet.
+
+**[Potential Source](https://www.nlm.nih.gov/databases/download/hsdb.html)**
 
 ## The Bureau of Economic Analysis (BEA)
 Part of the US Department of Commerce, publishes the per capita personal income data used by TOXMAP.
@@ -74,4 +73,4 @@ Commercial nuclear power plant data found in TOXMAP.
 
 # Data To Do's
 
-- [ ] inspect the TRI data to see if one of the ID's in the existing coal plant data can be linked to records in the [Electricity Data Browser](https://www.eia.gov/electricity/data/browser)
+- [ ] Inspect the TRI data to see if one of the ID's in the existing coal plant data can be linked to records in the [Electricity Data Browser](https://www.eia.gov/electricity/data/browser)
