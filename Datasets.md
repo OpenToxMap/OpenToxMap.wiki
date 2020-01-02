@@ -1,29 +1,21 @@
 This page will be used to track the data-sets used in the original site and replacements.
 
-# Data Sources
-
-| Dataset        |  Update Frequency | GeoJSON | WMS | Esri REST | JSON | CSV | SHP |
-| -------------- | :---------------: | :-----: | :--: | :------: |:---: | :---: | :----: |
-| [Toxic Release Inventory (TRI)](https://edg.epa.gov/metadata/catalog/search/resource/details.page?uuid=%7BFA9226D4-30CB-4DC5-AEA9-FCB2A03CA7C5%7D) | Monthly | [Y](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson) | [Y](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS) | [Y](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer/23/query?outFields=*&where=1%3D1) | | [Y](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.csv?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D) | [Y](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.zip?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D) |
-| [Superfund Sites](https://www.epa.gov/superfund/national-priorities-list-npl-sites-state) | | | |[Y](https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/Superfund_National_Priorities_List_(NPL)_Sites_with_Status_Information/FeatureServer/0) | | | |
-| US Census Data | | | | | | | |
-| National Cancer Institute SEER | | | | | | | |
-| EPA's Air Markets Program Data | | | | | | | |
-| Energy Information Administration (EIA) - Coal Plants | | | | | | | |
-| EPA's Facility Registry System (FRS) | | | | | | | |
-| Hazardous Substances Databank (HSDB) | | | | | | | |
-| The Bureau of Economic Analysis (BEA) | | | | | | | |
-| National Atlas of the United States of America (USGS) | | | | | | | |
-| Environment and Climate Change Canada | | | | | | | |
-| Nuclear Regulatory Commission | | | | | | | |
-
 [Web Map](https://seankmcg.maps.arcgis.com/home/webmap/viewer.html?webmap=cc64fc2335d54830b4b830054c278bf7) of current data inventory
 
 # Data Descriptions from Original Site
 
 The following list of data is from the last [Internet Archive](https://web.archive.org/web/20191214030326/https://toxmap.nlm.nih.gov/toxmap/faq/2009/08/what-data-sources-does-toxmap-use.html) capture of the TOXMAP application before it being decommissioned on December 14th, 2019.  
 
-* **Toxic Release Inventory (TRI)** - TOXMAP uses the TRI data from the 2016 National Analysis dataset
+* ## Toxic Release Inventory (TRI) - TOXMAP uses the TRI data from the 2016 National Analysis dataset
+
+**Available as:**
+- [GeoJSON](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson)
+- [WMS](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS)
+- [Esri REST](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/)
+- [JSON]()
+- [CSV]()
+- [SHP]()
+
 
 * **EPA's CERCLIS** - Information about Superfund sites, such as the current status of cleanup efforts, cleanup milestones reached, and amounts of liquid and solid media treated at sites on the National Priorities List (NPL) or under consideration for the NPL.
 
