@@ -14,20 +14,22 @@ TOXMAP uses the TRI data from the 2016 National Analysis dataset
 **Available as:**
 - [GeoJSON](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson)
 - [WMS](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS)
-- [Esri REST](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/)
+- [GeoService](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/)
 - JSON
-- CSV
-- SHP
+- [CSV](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.csv?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D)
+- [SHP](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.zip?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D)
 
 ## EPA's CERCLIS
 Information about Superfund sites, such as the current status of cleanup efforts, cleanup milestones reached, and amounts of liquid and solid media treated at sites on the National Priorities List (NPL) or under consideration for the NPL.
+
+**[Metadata](https://www.arcgis.com/home/item.html?id=e2442b425b114b7588bdb27ba128af95)**
 
 **Update Frequency:** Unknown
 
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -40,7 +42,7 @@ TOXMAP Census data from 2000 and 2010 which includes selected details about coun
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -53,7 +55,7 @@ NCI's cancer and disease mortality data.
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -67,7 +69,7 @@ A publicly-available data system from the EPA Clean Air Markets program. TOXMAP 
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -80,7 +82,7 @@ Coal plants in TOXMAP link to their associated record in the EIA Electricity Dat
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -93,7 +95,7 @@ TOXMAP plots the location of TRI facilities using addresses and coordinates from
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -106,7 +108,7 @@ A comprehensive toxicological information on more than 4,700 chemicals. Data in 
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -119,7 +121,7 @@ Part of the US Department of Commerce, publishes the per capita personal income 
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -132,7 +134,7 @@ Now part of The National Map for 1990 county-level demographics (age, male/femal
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -145,7 +147,7 @@ Published data from the NPRI, Canada's legislated, publicly accessible inventory
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
@@ -158,7 +160,7 @@ Commercial nuclear power plant data found in TOXMAP.
 **Available as:**
 - GeoJSON
 - WMS
-- Esri REST
+- GeoService
 - JSON
 - CSV
 - SHP
