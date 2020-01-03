@@ -68,6 +68,14 @@ Now part of The National Map for 1990 county-level demographics (age, male/femal
 ## Environment and Climate Change Canada
 Published data from the NPRI, Canada's legislated, publicly accessible inventory of pollutant releases (to air, water and land), disposals and transfers for recycling.
 
+**[Metadata](https://open.canada.ca/data/en/dataset/3b7dd693-52dc-4e55-828f-37c8172f009b)**
+
+**Available as:**
+- [WMS](https://maps-cartes.ec.gc.ca/arcgis/services/NPRI_INRP/NPRI_INRP/MapServer/WMSServer?request=GetCapabilities&service=WMS&layers=5&legend_format=image/png&feature_info_type=text/html)
+- [GeoService](https://maps-cartes.ec.gc.ca/arcgis/rest/services/NPRI_INRP/NPRI_INRP/MapServer/)
+- [CSV](http://data.ec.gc.ca/data/substances/plansreports/national-pollutant-release-inventory-npri-geographic-distribution-of-npri-reporting-facilities/national-pollutant-release-inventory-npri-geographic-distribution-of-npri-reporting-facilities-mapping-service/npri-geo-lastest-reported-facilities.csv)
+- [Excel](http://data.ec.gc.ca/data/substances/plansreports/national-pollutant-release-inventory-npri-geographic-distribution-of-npri-reporting-facilities/national-pollutant-release-inventory-npri-geographic-distribution-of-npri-reporting-facilities-mapping-service/Npri-geo-lastest-reported-facilities.xlsx)
+
 ## Nuclear Regulatory Commission
 Commercial nuclear power plant data found in TOXMAP.
 
