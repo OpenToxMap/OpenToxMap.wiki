@@ -17,7 +17,6 @@ TOXMAP uses the TRI data from the 2016 National Analysis dataset
 - [GeoJSON](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.geojson)
 - [WMS](https://geodata.epa.gov/arcgis/services/OEI/FRS_INTERESTS/MapServer/WMSServer?request=GetCapabilities&service=WMS)
 - [GeoService](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer/)
-- JSON
 - [CSV](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.csv?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D)
 - [SHP](https://opendata.arcgis.com/datasets/2c4a0b5f85b945f8a67125e6a93fa7fe_23.zip?outSR=%7B%22latestWkid%22%3A4269%2C%22wkid%22%3A4269%7D)
 
