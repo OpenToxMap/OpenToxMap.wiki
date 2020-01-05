@@ -1,7 +1,5 @@
 This page will be used to track the data-sets used in the original site and replacements.
 
-[Web Map](https://seankmcg.maps.arcgis.com/home/webmap/viewer.html?webmap=cc64fc2335d54830b4b830054c278bf7) of current data inventory
-
 # Data Descriptions from Original Site
 
 The following list of data is from the last [Internet Archive](https://web.archive.org/web/20191214030326/https://toxmap.nlm.nih.gov/toxmap/faq/2009/08/what-data-sources-does-toxmap-use.html) capture of the TOXMAP application before it being decommissioned on December 14th, 2019.
@@ -77,6 +75,10 @@ Published data from the NPRI, Canada's legislated, publicly accessible inventory
 
 ## Nuclear Regulatory Commission
 Commercial nuclear power plant data found in TOXMAP.
+
+# Other Data
+
+## EPA Air Quality
 
 # Data To Do's
 
